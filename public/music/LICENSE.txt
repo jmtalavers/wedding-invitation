@@ -1,0 +1,4 @@
+A Quiet Promise — original synthesized audio created for this project.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Reproduce using: node scripts/generate-music.mjs
